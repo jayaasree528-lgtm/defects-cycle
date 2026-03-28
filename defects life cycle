@@ -1,0 +1,53 @@
+1. Explain in detail about defect status ?
+Defect status represents the current state of a defect at any point in time during the defect life cycle 
+It helps track progress , responsibilites and action on a defect
+1.New
+Tester finds a defect and logs it
+Status is marked as New
+2. Assigned
+Defect is assigned to a developer
+Developer starts analyzing it
+3. Open
+Developer begins working on the defect
+Investigation and fixing starts
+4. Fixed (Resolved)
+Developer fixes the defect
+Status changed to Fixed
+Sent back to tester for verification
+5. Retest
+Tester rechecks the defect
+Verifies whether the fix is working properly
+6. Verified
+If the fix works correctly
+Tester marks defect as Verified
+7. Closed
+Defect is completely resolved
+No further action needed
+
+2. Explian difference between severity and priority with examples ?
+software testing, severity and priority are two important concepts used to decide how serious a defect is and how quickly it should be fixed.
+1. Severity
+Severity is the impact of the defect on the system or application.
+It tells how serious the defect is
+Usually decided by the tester
+Levels of Severity:
+Critical – System crashes, data loss
+High – Major functionality not working
+Medium – Some functionality affected
+Low – Minor issues (UI, spelling mistakes)
+Example:
+App crashes when clicking “Pay Now”
+Severity: Critical
+Typo in homepage text
+Severity: Low
+2. Priority
+Priority is the urgency to fix the defect.
+It tells how quickly the defect should be fixed
+Usually decided by manager / product owner
+Levels of Priority:
+High – Fix immediately
+Medium – Fix soon
+Low – Fix later
+Example:
+Typo in company name on homepage before release
+Priority: High (even though severity is low)
